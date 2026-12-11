@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070912">
+  <meta name="description" content="Code.Studio by Chandru — Independent freelance web development for websites, web apps, and practical Python tools.">
+  <meta property="og:title" content="Code.Studio — Freelance Web Development by Chandru">
+  <meta property="og:description" content="Work directly with Chandru on responsive websites, web applications, and Python projects. Clear scope, direct communication, and a clean handoff.">
+  <meta property="og:type" content="website">
+  <title>Code.Studio — Freelance Web Development by Chandru</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <!-- TOP VERIFICATION & SLA BAR -->
+  <div class="trust-banner">
+    <div class="container trust-banner-inner">
+      <div class="trust-banner-items">
+        <span class="trust-pill-inline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Client-Focused Project Handoff
+        </span>
+        <span class="trust-pill-inline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Direct Communication
+        </span>
+        <span class="trust-pill-inline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+          Clear Quotes Before Work
+        </span>
+      </div>
+      <div class="live-clock" id="ist-clock">Chennai, IN · IST</div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Code Studio Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>code<span class="brand-dot">.</span>studio</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#guarantees">Guarantees</a>
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#estimator">Scope Builder</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#contact">Book a Project ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="container hero" id="home">
+      <div>
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</div>
+        <h1>Websites, web apps &amp; <span class="gradient-text">Python solutions built with purpose.</span></h1>
+        <p class="hero-lead">
+          Hi, I’m <strong>Chandru</strong>, a BCA student and independent developer behind <strong>Code.Studio</strong>. I work with individuals and small businesses to create responsive websites, useful web applications, and Python-based tools—with clear communication from first discussion to final handoff.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Start a Project <span>↗</span></a>
+          <a class="btn btn-secondary" href="#work">Explore Projects ↓</a>
+        </div>
+
+        <!-- VERIFIED FOUNDER IDENTITY CARD -->
+        <div class="verified-strip">
+          <div class="founder-avatar" aria-hidden="true">
+            CT
+            <span class="verified-check" title="Independent Developer">✓</span>
+          </div>
+          <div class="verified-meta">
+            <strong>Chandru T. <span class="verified-tag">INDEPENDENT DEVELOPER</span></strong>
+            <span>Web Development · Python · JavaScript · <a href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#cbbaff;">GitHub</a> · <a href="https://www.linkedin.com/in/mr-chandru-t31/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#cbbaff;">LinkedIn</a></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE CODE WINDOW -->
+      <div class="hero-visual">
+        <div class="orbit-ring orbit-1"></div>
+        <div class="orbit-ring orbit-2"></div>
+        <div class="ide-card">
+          <div class="ide-header">
+            <div class="ide-dots"><i></i><i></i><i></i></div>
+            <div class="ide-tabs" role="tablist">
+              <button class="ide-tab active" data-tab="web">contract.ts</button>
+              <button class="ide-tab" data-tab="ai">agent.py</button>
+              <button class="ide-tab" data-tab="api">audit.sh</button>
+            </div>
+          </div>
+          <div class="ide-body" id="ide-code"></div>
+          <div class="ide-footer">
+            <span class="ide-status"><i></i> Thoughtful Development · Clear Handoff</span>
+            <span>CODE.STUDIO ✦ CHANDRU</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY WORK WITH ME -->
+    <section class="container trust-pillars reveal" id="guarantees">
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Source Code Handoff</h3>
+          <p>The agreed source files and project handoff are provided when the work is completed.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <h3>Affordable, Clear Pricing</h3>
+          <p>Budget-friendly starting prices with a clear quote, agreed deliverables, and timeline before development begins.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Work Directly With Me</h3>
+          <p>Discuss requirements and feedback directly with the person building your project.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Post-Launch Support</h3>
+          <p>Support and follow-up improvements can be agreed based on your project needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / PRODUCTIZED PACKAGES -->
+    <section class="block reveal" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">SERVICES &amp; PACKAGES</div>
+            <h2>Practical services. <span class="gradient-text">A clear process.</span></h2>
+          </div>
+          <p>Affordable starting prices for students, individuals, and small businesses. Choose the service that fits your idea; final scope, timeline, and pricing are confirmed before work begins.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">⌘</div>
+              <div class="service-meta-right">
+                <div class="service-price"><span>From </span>₹499</div>
+                <span class="service-timeline">5–10 DAYS</span>
+              </div>
+            </div>
+            <h3>Launchpad Website</h3>
+            <p>Responsive landing pages and small business websites, with the scope tailored to your content and goals.</p>
+            <ul class="deliverable-list">
+              <li>Landing pages and starter websites</li>
+              <li>Responsive UI, mobile polish &amp; SEO basics</li>
+              <li>Transparent quote before work starts</li>
+            </ul>
+            <button class="service-select-btn" data-select-service="Website Development">Select Launchpad (From ₹499) →</button>
+          </article>
+
+          <article class="service-card featured">
+            <span class="popular-badge">MOST POPULAR</span>
+            <div class="service-top">
+              <div class="service-icon">✳</div>
+              <div class="service-meta-right">
+                <div class="service-price">From ₹2,999</div>
+                <span class="service-timeline">2–3 WEEKS</span>
+              </div>
+            </div>
+            <h3>Full-Stack Web App / MVP</h3>
+            <p>Custom web app prototypes, dashboards, and business workflows scoped around the features you need.</p>
+            <ul class="deliverable-list">
+              <li>Auth, real-time database &amp; admin views</li>
+              <li>Billing/POS workflows &amp; API hooks</li>
+              <li>Source code handoff &amp; setup guidance</li>
+            </ul>
+            <button class="service-select-btn" data-select-service="Full-Stack Web App">Select Full-Stack App →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">⌁</div>
+              <div class="service-meta-right">
+                <div class="service-price"><span>From </span>₹1,499</div>
+                <span class="service-timeline">1–2 WEEKS</span>
+              </div>
+            </div>
+            <h3>Python &amp; AI Automation</h3>
+            <p>Python scripts, data-processing utilities, and API or AI integrations for practical tasks.</p>
+            <ul class="deliverable-list">
+              <li>Python scripts &amp; workflow automation</li>
+              <li>Data/file processing &amp; LLM integrations</li>
+              <li>Clean code transfer &amp; setup guide</li>
+            </ul>
+            <button class="service-select-btn" data-select-service="Python & AI Automation">Select AI &amp; Automation (From ₹1,499) →</button>
+          </article>
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">✧</div>
+              <div class="service-meta-right">
+                <div class="service-price"><span>From </span>₹799</div>
+                <span class="service-timeline">SCOPE BASED</span>
+              </div>
+            </div>
+            <h3>UI/UX Design &amp; Website Redesign</h3>
+            <p>Clean, user-friendly layouts and visual improvements for new websites or existing pages.</p>
+            <ul class="deliverable-list">
+              <li>Website layouts and landing page design</li>
+              <li>Mobile-first interface improvements</li>
+              <li>Redesign suggestions and design handoff</li>
+            </ul>
+            <button class="service-select-btn" data-select-service="UI/UX Design &amp; Website Redesign">Select UI/UX Design (From ₹799) →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">⌘</div>
+              <div class="service-meta-right">
+                <div class="service-price"><span>From </span>₹599</div>
+                <span class="service-timeline">SCOPE BASED</span>
+              </div>
+            </div>
+            <h3>Database &amp; API Integration</h3>
+            <p>Connect your website or application to databases and external services with practical API integrations.</p>
+            <ul class="deliverable-list">
+              <li>Database setup and basic data structure</li>
+              <li>REST API integration and data exchange</li>
+              <li>Backend connection and setup guidance</li>
+            </ul>
+            <button class="service-select-btn" data-select-service="Database &amp; API Integration">Select Database &amp; API (From ₹599) →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="block reveal" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">SELECTED WORK</div>
+            <h2>Selected projects &amp; <span class="gradient-text">learning in practice.</span></h2>
+          </div>
+          <p>Explore selected projects, the problems they address, and the technologies used. Some projects are prototypes or works in progress.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Full-Stack Web</button>
+          <button class="filter-btn" data-filter="ai">Python &amp; AI</button>
+          <button class="filter-btn" data-filter="api">Frontend &amp; API</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-visual visual-billing">
+              <div class="mini-window">
+                <div class="mini-top"><i></i><i></i><i></i><span>pos-terminal.app</span></div>
+                <div class="mini-body">
+                  <div class="mini-label">SAMPLE DAILY SALES</div>
+                  <div class="mini-number">₹ 12,480</div>
+                  <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>FULL-STACK APP</span><span>POS &amp; RETAIL</span></div>
+              <h3>Real-Time Billing &amp; POS</h3>
+              <p>Retail checkout terminal supporting instant itemized invoicing, Cash/UPI split payments, and live daily sales analytics.</p>
+              <div class="project-tags"><span>JavaScript</span><span>Firebase</span><span>CSS Grid</span></div>
+              <div class="project-actions-row">
+                <button class="project-cta" data-case="billing">Case Study <span>→</span></button>
+                <a class="repo-link" href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer" title="View on GitHub">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-visual visual-ai">
+              <div class="ai-orb"><span>AI</span></div>
+              <div class="ai-ring"></div>
+              <div class="ai-ring ring-two"></div>
+              <div class="ai-caption">ASK · LEARN · AUTOMATE</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>PYTHON · LLM</span><span>AI ASSISTANT</span></div>
+              <h3>PocketSmart AI</h3>
+              <p>Accessible AI productivity companion designed to simplify everyday research, summarization, and task workflows.</p>
+              <div class="project-tags"><span>Python</span><span>REST APIs</span><span>Prompt Eng</span></div>
+              <div class="project-actions-row">
+                <button class="project-cta" data-case="ai">Case Study <span>→</span></button>
+                <a class="repo-link" href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer" title="View on GitHub">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="api">
+            <div class="project-visual visual-weather">
+              <div class="weather-sun">☼</div>
+              <div class="weather-degree">28°</div>
+              <div class="weather-label">LIVE FORECAST · CHENNAI</div>
+              <div class="weather-cloud">☁</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>FRONTEND · API</span><span>DATA VISUALIZATION</span></div>
+              <h3>Clarity Weather Dashboard</h3>
+              <p>Zero-clutter weather telemetry interface transforming raw meteorological API streams into an intuitive daily forecast.</p>
+              <div class="project-tags"><span>JavaScript</span><span>Weather API</span><span>Responsive UI</span></div>
+              <div class="project-actions-row">
+                <button class="project-cta" data-case="weather">Case Study <span>→</span></button>
+                <a class="repo-link" href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer" title="View on GitHub">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-visual visual-gdg">
+              <div class="mini-window dp-window">
+                <div class="mini-top"><i></i><i></i><i></i><span>gdg-aasc · community</span></div>
+                <div class="mini-body">
+                  <div class="gdg-dots"><b></b><b></b><b></b><b></b></div>
+                  <div class="dp-title">Learn. Build. Innovate.</div>
+                  <div class="dp-chips"><span>Events</span><span>Team</span><span>Projects</span><span>Blog</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>COMMUNITY PLATFORM</span><span>GDG ON CAMPUS</span></div>
+              <h3>GDG AASC Website</h3>
+              <p>A responsive chapter platform for showcasing community activities, events, projects, technology domains, team members, and developer stories.</p>
+              <div class="project-tags"><span>React 19</span><span>JavaScript</span><span>Tailwind CSS</span><span>Firebase-ready</span></div>
+              <div class="project-actions-row">
+                <button class="project-cta" data-case="gdg">Case Study <span>→</span></button>
+                <a class="repo-link" href="https://github.com/mrchandrut-coder/GDG-AASC-website" target="_blank" rel="noopener noreferrer" title="View source on GitHub">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-visual visual-events">
+              <div class="site-dp">
+                <div class="site-bar"><i></i><i></i><i></i><span>college-events.web</span></div>
+                <div class="site-nav"><b>EventHub</b><span>Events</span><span>Register</span><span>Admin</span></div>
+                <div class="site-grid">
+                  <div class="site-card"><strong>Hackathon</strong><em><i style="width:86%"></i></em><small>43 / 50 seats</small></div>
+                  <div class="site-card"><strong>Quiz</strong><em><i style="width:76%"></i></em><small>38 / 50 seats</small></div>
+                  <div class="site-card"><strong>Paper</strong><em><i style="width:40%"></i></em><small>12 / 30 seats</small></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>EVENT MANAGEMENT</span><span>REGISTRATION APP</span></div>
+              <h3>College Event Organizer</h3>
+              <p>A college event registration application with 18 events, seat limits, registration management, admin tools, and CSV export.</p>
+              <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Local Storage</span></div>
+              <div class="project-actions-row">
+                <button class="project-cta" data-case="events">Case Study <span>→</span></button>
+                <a class="repo-link" href="https://github.com/mrchandrut-coder/Events-organizers-application-" target="_blank" rel="noopener noreferrer" title="View source on GitHub">Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINEERING QUALITY & STANDARDS -->
+    <section class="block reveal" id="standards">
+      <div class="container">
+        <div class="standards-panel">
+          <div>
+            <div class="eyebrow">BUILD STANDARDS</div>
+            <h2>A thoughtful approach to <span class="gradient-text">every project.</span></h2>
+            <p>A good project should be usable, responsive, and easy to maintain. I focus on practical checks before handing work over.</p>
+            <div class="lighthouse-badges">
+              <div class="lh-score">
+                <div class="lh-num">01</div>
+                <div class="lh-name">Responsive</div>
+              </div>
+              <div class="lh-score">
+                <div class="lh-num">02</div>
+                <div class="lh-name">Usability</div>
+              </div>
+              <div class="lh-score">
+                <div class="lh-num">03</div>
+                <div class="lh-name">SEO Basics</div>
+              </div>
+              <div class="lh-score">
+                <div class="lh-num">04</div>
+                <div class="lh-name">Handoff</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="checklist-box">
+            <div class="check-row">
+              <b>[01]</b>
+              <div>
+                <strong>Organised Project Files</strong>
+                <span>Readable files and setup notes help you understand and continue the project.</span>
+              </div>
+            </div>
+            <div class="check-row">
+              <b>[02]</b>
+              <div>
+                <strong>Responsive Layouts</strong>
+                <span>Checked across common screen sizes and modern browsers before handoff.</span>
+              </div>
+            </div>
+            <div class="check-row">
+              <b>[03]</b>
+              <div>
+                <strong>Respect for Your Work</strong>
+                <span>Project details and shared materials are treated with care. Confidentiality terms can be discussed when needed.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SCOPE & TIMELINE ESTIMATOR -->
+    <section class="block reveal" id="estimator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">INTERACTIVE SCOPE BUILDER</div>
+            <h2>Plan your build in <span class="gradient-text">30 seconds.</span></h2>
+          </div>
+          <p>Select your project type and capabilities to preview an estimated sprint timeline and pre-fill your brief.</p>
+        </div>
+
+        <div class="estimator-card">
+          <div>
+            <div class="est-group">
+              <span class="est-label">1. Primary Build Type</span>
+              <div class="est-pills" id="est-type">
+                <button type="button" class="est-pill active" data-val="Website Development" data-days="7" data-price="499" data-stack="HTML5, CSS3, Vanilla JS">Website (From ₹499)</button>
+                <button type="button" class="est-pill" data-val="Full-Stack Web App" data-days="16" data-price="2999" data-stack="JS, Firebase Auth & DB, REST API">Full-Stack App / POS (From ₹2,999)</button>
+                <button type="button" class="est-pill" data-val="Python & AI Automation" data-days="10" data-price="1499" data-stack="Python, LLM APIs, Automation">Python &amp; AI Tool (From ₹1,499)</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <span class="est-label">2. Optional Capabilities (Toggle any)</span>
+              <div class="est-pills" id="est-addons">
+                <button type="button" class="est-pill" data-addon="Custom UI/UX Wireframes" data-extra="2" data-fee="500">+ Custom UI (+₹500)</button>
+                <button type="button" class="est-pill" data-addon="User Login & Database" data-extra="3" data-fee="900">+ Auth &amp; DB (+₹900)</button>
+                <button type="button" class="est-pill" data-addon="AI / Chatbot Integration" data-extra="3" data-fee="900">+ AI / LLM API (+₹900)</button>
+                <button type="button" class="est-pill" data-addon="Payment / UPI Gateway" data-extra="2" data-fee="700">+ Payments (+₹700)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="est-summary">
+            <div class="est-summary-tag">ESTIMATED SPRINT BLUEPRINT</div>
+            <div class="est-result-title" id="est-title">Website (From ₹499)</div>
+            <div class="est-result-sub">Indicative starting estimates · Final quote confirmed after scope review.</div>
+
+            <div class="est-specs">
+              <div class="est-spec-row"><span>Estimated Price:</span><strong id="est-price">From ₹499</strong></div>
+              <div class="est-spec-row"><span>Payment Plan:</span><strong id="est-split">Agreed before work starts</strong></div>
+              <div class="est-spec-row"><span>Estimated Turnaround:</span><strong id="est-days">~7 Working Days</strong></div>
+              <div class="est-spec-row"><span>Recommended Stack:</span><strong id="est-stack">HTML5, CSS3, Vanilla JS</strong></div>
+              <div class="est-spec-row"><span>Selected Add-ons:</span><strong id="est-addon-count">None</strong></div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="apply-estimate" style="width: 100%;">Use This Blueprint in Inquiry ↗</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="block reveal" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">TRANSPARENT WORKFLOW</div>
+            <h2>A clear process <span class="gradient-text">from day one.</span></h2>
+          </div>
+          <p>We agree on the scope and update frequency before work begins. You can review progress and share feedback along the way.</p>
+        </div>
+        <div class="process-grid">
+          <div class="step-card">
+            <span class="step-badge">STEP 01 · DAY 1–2</span>
+            <h3>Plan &amp; Scope</h3>
+            <p>We discuss your goal, users, required features, and a realistic timeline before development begins.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">STEP 02 · SPRINT BUILD</span>
+            <h3>Build & Review</h3>
+            <p>I build the agreed features and share previews when available so you can review the direction early.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">STEP 03 · LAUNCH</span>
+            <h3>Deploy &amp; Full Handoff</h3>
+            <p>Final checks, deployment where included in the scope, and a handoff of the agreed project files and setup instructions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER & STACK -->
+    <section class="block reveal" id="about">
+      <div class="container">
+        <div class="about-card">
+          <div>
+            <div class="eyebrow">ABOUT CODE.STUDIO</div>
+            <h2>Engineered by <span class="gradient-text">T. Chandru</span></h2>
+            <p>
+              Code.Studio is my independent freelance practice. I’m a second-year BCA student building practical experience through projects in frontend development, JavaScript, Python, and backend technologies. I take on carefully scoped website and software projects, communicate directly, and aim to deliver clean, understandable work.
+            </p>
+            <div class="social-row">
+              <a class="social-pill" href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg> GitHub ↗</a>
+              <a class="social-pill" href="https://www.linkedin.com/in/mr-chandru-t31/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg> LinkedIn ↗</a>
+              <a class="social-pill" href="https://mrchandrut-coder.github.io/Personal-portfolio/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Portfolio ↗</a>
+              <a class="social-pill" href="mailto:mrchandru.t@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> mrchandru.t@gmail.com</a>
+            </div>
+          </div>
+          <div class="stack-box">
+            <div class="stack-title">TOOLS &amp; TECHNOLOGIES</div>
+            <div class="stack-tags">
+              <span>HTML5 &amp; CSS3</span>
+              <span>JavaScript (ES6+)</span>
+              <span>Python &amp; AI APIs</span>
+              <span>Firebase Auth &amp; DB</span>
+              <span>REST &amp; Webhooks</span>
+              <span>Git &amp; Cloud Deploy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="block reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">FREQUENTLY ASKED</div>
+            <h2>Straightforward <span class="gradient-text">answers.</span></h2>
+          </div>
+          <p>A few useful details about scope, payments, and working together.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Who owns the code and assets once the project is finished?</summary>
+            <div class="faq-answer">After the agreed payment is complete, I’ll hand over the project source files and the access or credentials included in our project scope.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How are project payments handled?</summary>
+            <div class="faq-answer">Payment terms are discussed and agreed before work begins. For larger projects, payments can be split into mutually agreed milestones.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Can you sign an NDA before we discuss our project?</summary>
+            <div class="faq-answer">I’m happy to discuss confidentiality before you share sensitive information. If a formal NDA is needed, we can review and agree on its terms first.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How is project pricing decided?</summary>
+            <div class="faq-answer">The prices shown are indicative starting prices, not fixed quotes or a maximum. Final pricing depends on pages, features, integrations, and timeline. I’ll confirm the scope and quote before starting.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you provide support after launch?</summary>
+            <div class="faq-answer">Any included bug-fix period and ongoing support are confirmed in the project agreement. New features or larger changes may be quoted separately.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="block reveal" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="eyebrow"><span class="status-dot"></span> START A CONVERSATION</div>
+            <h2>Ready to build? <span class="gradient-text">Let's talk scope.</span></h2>
+            <p>Tell me a little about what you want to build. I’ll review your brief and get back to you to discuss the requirements, scope, and next steps.</p>
+
+            <div class="direct-box">
+              <div class="direct-label">DIRECT STUDIO EMAIL</div>
+              <div class="email-copy-row">
+                <span class="email-text" id="email-addr">mrchandru.t@gmail.com</span>
+                <button type="button" class="copy-btn" id="copy-email">Copy</button>
+              </div>
+            </div>
+
+            <div class="sla-note">
+              <span>✓</span> Project details are reviewed directly · Confidentiality can be discussed
+            </div>
+          </div>
+
+          <form class="inquiry-form" id="project-form">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="Alex Rivera" required>
+              </div>
+              <div class="field">
+                <label for="email">Work Email</label>
+                <input id="email" name="email" type="email" placeholder="alex@company.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="service">What do you need?</label>
+                <select id="service" name="service">
+                  <option value="Website Development">Business / Landing Website</option>
+                  <option value="Full-Stack Web App">Full-Stack Web App / POS</option>
+                  <option value="Python & AI Automation">Python / AI Automation</option>
+                  <option value="Other">Other / Custom Project</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="timeline">Target Timeline</label>
+                <select id="timeline" name="timeline">
+                  <option value="ASAP (1-2 weeks)">ASAP (1–2 weeks)</option>
+                  <option value="2-4 weeks">2–4 weeks</option>
+                  <option value="1-2 months">1–2 months</option>
+                  <option value="3-6 months">3–6 months</option>
+                  <option value="6+ months">6+ months</option>
+                  <option value="Flexible">Flexible / Exploring</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="details">Project Brief</label>
+              <textarea id="details" name="details" placeholder="Tell me about your idea, goals, or current bottleneck..." required></textarea>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr auto; gap: 10px;">
+              <button type="submit" class="btn btn-primary">Open Pre-Filled Email <span>↗</span></button>
+              <button type="button" class="btn btn-secondary" id="copy-brief">Copy Brief</button>
+            </div>
+            <div class="form-note">Your inquiry is confidential and goes directly to Chandru (mrchandru.t@gmail.com).</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>code<span class="brand-dot">.</span>studio</span>
+      </a>
+      <div class="footer-links">
+        <a href="https://github.com/mrchandrut-coder" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg> GitHub</a>
+        <a href="https://www.linkedin.com/in/mr-chandru-t31/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg> LinkedIn</a>
+        <a href="https://mrchandrut-coder.github.io/Personal-portfolio/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Portfolio</a>
+        <a href="mailto:mrchandru.t@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> mrchandru.t@gmail.com</a>
+      </div>
+      <span>© <span id="year"></span> Code.Studio · Chennai, India</span>
+      <span class="footer-credit">Engineered by T.Chandru</span>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- CASE STUDY MODAL -->
+  <dialog class="case-modal" id="case-modal">
+    <div class="modal-head">
+      <h3 id="modal-title">Case Study</h3>
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" id="modal-dismiss">Close</button>
+      <a class="btn btn-primary" href="#contact" id="modal-cta">Build Something Similar ↗</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
